@@ -1,0 +1,4 @@
+alpaca-py
+flask
+python-dotenv
+waitress
